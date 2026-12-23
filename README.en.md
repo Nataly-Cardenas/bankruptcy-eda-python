@@ -73,7 +73,7 @@ The book is written to `_build/html/index.html` and uses the saved outputs, with
 | Stage | Repository |
 |---|---|
 | **EDA in Python** | this repository |
-| EDA in R | [BancarrotaEmpresarial_R](https://github.com/lauraformore/BancarrotaEmpresarial_R) |
+| EDA in R | [bankruptcy-eda-r](https://github.com/Nataly-Cardenas/bankruptcy-eda-r) |
 | Modeling | [bankruptcy-prediction-ml](https://github.com/Nataly-Cardenas/bankruptcy-prediction-ml) |
 | Dashboard | [DASH_VIZ](https://github.com/lauraformore/DASH_VIZ) |
 

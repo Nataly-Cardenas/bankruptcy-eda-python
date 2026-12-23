@@ -71,7 +71,7 @@ El libro queda en `_build/html/index.html` y usa las salidas guardadas, sin volv
 | Etapa | Repositorio |
 |---|---|
 | **EDA en Python** | este repositorio |
-| EDA en R | [BancarrotaEmpresarial_R](https://github.com/lauraformore/BancarrotaEmpresarial_R) |
+| EDA en R | [bankruptcy-eda-r](https://github.com/Nataly-Cardenas/bankruptcy-eda-r) |
 | Modelado | [bankruptcy-prediction-ml](https://github.com/Nataly-Cardenas/bankruptcy-prediction-ml) |
 | Dashboard | [DASH_VIZ](https://github.com/lauraformore/DASH_VIZ) |
 
