@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://nataly-cardenas.github.io/bankruptcy-eda-python/"><img src="https://img.shields.io/badge/Read%20the%20book-0601AB?style=for-the-badge" alt="Read the book"/></a>
-  <a href="https://dashboardvisualitation.vercel.app"><img src="https://img.shields.io/badge/Dashboard-2044FA?style=for-the-badge" alt="Dashboard"/></a>
+  <a href="https://github.com/Nataly-Cardenas/bankruptcy-dashboard-dash"><img src="https://img.shields.io/badge/Dashboard-2044FA?style=for-the-badge" alt="Dashboard"/></a>
   <a href="https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction"><img src="https://img.shields.io/badge/UCI%20data-776EFE?style=for-the-badge" alt="UCI data"/></a>
   <img src="https://img.shields.io/badge/Python%20%C2%B7%20Jupyter%20Book-0601AB?style=for-the-badge" alt="Python and Jupyter Book"/>
 </p>
@@ -100,7 +100,7 @@ Department of Mathematics, Physics and Data Science, Universidad del Norte. Cour
 
 <p align="center">
   <a href="https://nataly-cardenas.github.io/bankruptcy-eda-python/"><img src="https://img.shields.io/badge/Leer%20el%20libro-0601AB?style=for-the-badge" alt="Leer el libro"/></a>
-  <a href="https://dashboardvisualitation.vercel.app"><img src="https://img.shields.io/badge/Dashboard-2044FA?style=for-the-badge" alt="Dashboard"/></a>
+  <a href="https://github.com/Nataly-Cardenas/bankruptcy-dashboard-dash"><img src="https://img.shields.io/badge/Dashboard-2044FA?style=for-the-badge" alt="Dashboard"/></a>
   <a href="https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction"><img src="https://img.shields.io/badge/Datos%20UCI-776EFE?style=for-the-badge" alt="Datos UCI"/></a>
   <img src="https://img.shields.io/badge/Python%20%C2%B7%20Jupyter%20Book-0601AB?style=for-the-badge" alt="Python y Jupyter Book"/>
 </p>
