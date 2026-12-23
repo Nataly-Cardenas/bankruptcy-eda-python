@@ -95,5 +95,5 @@ Conjunto de datos
 - [Kaggle — Company Bankruptcy Prediction](https://www.kaggle.com/datasets/fedesoriano/company-bankruptcy-prediction)
 
 Repositorio del proyecto
-- [GitHub](https://github.com/lauraformore/BancarrotaEmpresarial_VIZ)
+- [GitHub](https://github.com/Nataly-Cardenas/bankruptcy-eda-python)
 :::

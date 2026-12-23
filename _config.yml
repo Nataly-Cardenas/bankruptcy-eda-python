@@ -8,7 +8,7 @@ html:
   use_repository_button: true
 
 repository:
-  url: https://github.com/lauraformore/BancarrotaEmpresarial_VIZ
+  url: https://github.com/Nataly-Cardenas/bankruptcy-eda-python
   branch: main
 
 sphinx:
@@ -18,4 +18,4 @@ sphinx:
   extra_extensions:
     - sphinx_design   # necesario para los ::::{grid} y :::{grid-item-card} de tu index.md
 
-exclude_patterns: ["README.md"]
+exclude_patterns: ["README.md", "README.en.md"]
