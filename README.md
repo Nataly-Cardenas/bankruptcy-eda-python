@@ -40,8 +40,7 @@ The whole analysis uses only the 5,455 training companies, so no information lea
 | *Borrowing dependency* | +0.222 |
 | *Debt ratio %* | +0.220 |
 
-> [!NOTE]
-> These are associations, not causes. With this many companies, a difference can be significant and still be small.
+> **Note:** These are associations, not causes. With this many companies, a difference can be significant and still be small.
 
 ## What the analysis covers
 
@@ -126,8 +125,7 @@ Todo el análisis usa solo las 5.455 empresas de entrenamiento, para no filtrar 
 | *Borrowing dependency* | +0,222 |
 | *Debt ratio %* | +0,220 |
 
-> [!NOTE]
-> Son asociaciones, no causas. Con tantas empresas, una diferencia puede ser significativa y aun así pequeña.
+> **Nota:** Son asociaciones, no causas. Con tantas empresas, una diferencia puede ser significativa y aun así pequeña.
 
 ## Qué incluye el análisis
 
